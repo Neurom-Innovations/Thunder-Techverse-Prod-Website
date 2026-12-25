@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 550 240" fill="none" stroke="#D9BE94" stroke-width=".9">
+  <title>Wireframe terrain study</title>
+  <defs>
+    <!-- Cross sections through the same landform at four depths -->
+    <path id="a" d="M16 153C50 138 80 142 122 126S197 32 241 42 288 101 341 104 421 70 454 84 503 116 534 114"/>
+    <path id="b" d="M16 165C50 144 80 153 122 133S197 66 241 71 288 116 341 119 421 77 454 96 503 129 534 128"/>
+    <path id="c" d="M16 177C50 150 80 164 122 140S197 100 241 100 288 131 341 134 421 84 454 108 503 142 534 142"/>
+    <path id="d" d="M16 189C50 156 80 175 122 147S197 134 241 129 288 146 341 149 421 91 454 120 503 155 534 156"/>
+    <path id="e" d="M16 201C50 162 80 186 122 154S197 168 241 158 288 161 341 164 421 98 454 132 503 168 534 170"/>
+    <path id="f" d="M16 213C50 168 80 197 122 161S197 202 241 187 288 176 341 179 421 105 454 144 503 181 534 184"/>
+    <g id="sections">
+      <use xlink:href="#a"/><use xlink:href="#b"/><use xlink:href="#c"/><use xlink:href="#d"/><use xlink:href="#e"/><use xlink:href="#f"/>
+    </g>
+    <path id="target" d="M-7 0H7M0-7V7"/>
+  </defs>
+  <g stroke-width=".7" opacity=".68" stroke-dasharray="5 4">
+    <path d="M16 218V22M122 218V81M241 218V14M341 218V76M454 218V29M534 218V21M16 42h518M16 84h518M16 216h518"/>
+  </g>
+  <g opacity=".8">
+    <use xlink:href="#sections"/><use xlink:href="#sections" y="3"/><use xlink:href="#sections" y="6"/>
+    <use xlink:href="#sections" y="9"/>
+  </g>
+  <path stroke-width=".55" opacity=".84" d="M16 153v69m12-73v59m12-62v55m12-58v55m12-57v55m12-57v56m12-59v56m12-59v54m12-57v48m10-52v44m12-52v44m12-54v54m12-67v68m12-81v86m12-100v107m12-117v124m12-132v139m12-145v151m12-153v155m11-154v154m12-150v147m12-139v137m12-125v122m12-108v107m12-96v96m12-87v87m12-82v83m16-81v84m12-84v83m12-85v79m12-83v75m12-79v69m12-74v65m12-70v62m12-65v59m12-61v61m12-60v63m5-62v69m12-63v75m12-68v72m12-64v74m12-69v74m12-70v76m12-74v78m8-79v79"/>
+  <g stroke="#F5EDE0">
+    <use xlink:href="#target" x="16" y="42"/><use xlink:href="#target" x="534" y="42"/>
+    <use xlink:href="#target" x="16" y="216"/><use xlink:href="#target" x="534" y="216"/>
+    <use xlink:href="#target" x="241" y="42"/><circle cx="241" cy="42" r="4"/>
+    <use xlink:href="#target" x="454" y="84"/><circle cx="454" cy="84" r="4"/>
+  </g>
+</svg>

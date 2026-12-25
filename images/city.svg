@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 360" stroke-linejoin="round" fill="none" stroke="currentColor">
+  <title>Architectural elevation and tower crane</title>
+  <style>
+    svg { color:#3B2A20 } .paper { fill:#F5EDE0 } .clay { color:#A8583A }
+    .fine { stroke-width:.6 } .heavy { stroke-width:1.3 }
+  </style>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M0 32V0h32" stroke-width=".5"/>
+    </pattern>
+    <pattern id="slats" width="3" height="8" patternUnits="userSpaceOnUse">
+      <path d="M1 0v8" stroke-width=".6"/>
+    </pattern>
+    <pattern id="rooms" width="12" height="15" patternUnits="userSpaceOnUse">
+      <path d="M0 0h12v15H0zM2 3h8v10H2z" stroke-width=".5"/>
+    </pattern>
+    <pattern id="mast" width="14" height="16" x="248" y="66" patternUnits="userSpaceOnUse">
+      <path d="M0 0h14L0 16h14ZM0 0v16" stroke-width=".8"/>
+    </pattern>
+    <pattern id="truss" width="19" height="10" y="47" patternUnits="userSpaceOnUse">
+      <path d="m0 10 9.5-10L19 10" stroke-width=".8"/>
+    </pattern>
+    <g id="storey">
+      <path class="paper" d="M0 0h84v20H0Z"/>
+      <path d="M0 2h84M1 17h83M6 2v15m3-15v15M38 2v15m3-15v15M74 2v15m3-15v15"/>
+      <path class="fine" d="M9 2l29 15M9 17 38 2m3 0 33 15M41 17 74 2"/>
+    </g>
+    <path id="cross" d="M-6 0H6M0-6V6"/>
+  </defs>
+  <path d="M20 32h356v304H20z" opacity=".26" fill="url(#grid)" stroke="none"/>
+  <g class="clay fine">
+    <path d="M32 65v277M96 85v257M145 65v278M305 96v245M368 80v261M15 320h372M10 181h365M65 109h294M16 240h372" stroke-dasharray="9 4 2 4"/>
+    <path d="M52 110v210M47 115l10-10m-10 220 10-10M45 109h48M363 109v211M358 114l10-10m-10 221 10-10"/>
+    <use xlink:href="#cross" x="32" y="109"/><use xlink:href="#cross" x="32" y="320"/>
+    <use xlink:href="#cross" x="368" y="320"/><use xlink:href="#cross" x="145" y="109"/>
+  </g>
+  <g class="clay">
+    <path d="M248 306V66h14v240Z" fill="url(#mast)"/>
+    <path d="M250 46V20h9v26m-9-26L125 47m134-27 56 27M250 23l-48 24m57-24 37 24M255 20V8"/>
+    <path d="M85 47h238v10H85Z" fill="url(#truss)"/>
+    <path class="paper" d="M244 57h22v9h-22zM233 57h11v13h-11zM300 58h21v17h-21z"/>
+    <path d="M303 60h15v13h-15zM171 58v64m6-64v64m-9 0h12l-6 8zM174 130v4q7 5 6-2M166 57h16v4h-16z"/>
+  </g>
+  <g class="paper">
+    <path d="M68 320V113l53-13 24 13v207zM85 108V93l28-7 15 7v10"/>
+    <path d="M202 320V179h36v141M206 179v-8h20v8M219 171v-15"/>
+  </g>
+  <path d="M121 100v220h24V113Z" fill="url(#slats)"/>
+  <g transform="matrix(1 -.245 0 1 68 113)">
+    <path d="M3 3h47v207H3Z" fill="url(#rooms)"/>
+  </g>
+  <path d="M205 184h30v125h-30M210 184v123m5-123v123m5-123v123m5-123v123m5-123v123" class="fine"/>
+  <g transform="translate(137 160)">
+    <path class="fine" d="M6-15V0m3-14V0m29-13V0m3-16V0m33-12V0m3-11V0"/>
+    <use xlink:href="#storey"/><use xlink:href="#storey" y="20"/><use xlink:href="#storey" y="40"/>
+    <use xlink:href="#storey" y="60"/><use xlink:href="#storey" y="80"/><use xlink:href="#storey" y="100"/>
+    <use xlink:href="#storey" y="120"/><use xlink:href="#storey" y="140"/>
+  </g>
+  <path class="paper" d="M266 320V211l38-15 40 15v109Z"/>
+  <path d="M267 211l37-15v124h-37Z" fill="url(#slats)"/>
+  <path d="M308 216h33v103h-33z" fill="url(#rooms)"/>
+  <g class="paper">
+    <path d="M34 320v-63l36-9 61 9v63Z"/>
+    <path d="M196 320v-54l34-17 27 16 34-17 27 16v56Z"/>
+  </g>
+  <path d="M70 248v72m-32-55 28-7v62H38Z" fill="url(#slats)"/>
+  <path d="M75 262h51v57H75zM75 273h51m-51 11h51m-51 11h51m-51 11h51M90 262v57m20-57v57M196 266h122m-122 4h122m-122 33h122m-118-26h114v14H200zM204 277v14m10-14v14m10-14v14m10-14v14m10-14v14m10-14v14m10-14v14m10-14v14m10-14v14m10-14v14m10-14v14" class="fine"/>
+  <path d="M18 320h364M44 326h308" class="heavy"/>
+</svg>

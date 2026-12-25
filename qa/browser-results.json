@@ -1,0 +1,303 @@
+{
+  "chrome": {
+    "version": "159.0.8154.113",
+    "widths": {
+      "360": {
+        "longestLine": 46,
+        "width": 360,
+        "height": 6706,
+        "fonts": [
+          "Archivo:loaded",
+          "Source Sans 3:loaded"
+        ],
+        "h1": 1,
+        "brokenId": [],
+        "overflow": [],
+        "menu": true,
+        "heroLines": 3,
+        "sameRow": true,
+        "transitions": false,
+        "axe": [],
+        "menuAxe": [],
+        "interactions": "complete"
+      },
+      "768": {
+        "longestLine": 52,
+        "width": 768,
+        "height": 5224,
+        "fonts": [
+          "Archivo:loaded",
+          "Source Sans 3:loaded"
+        ],
+        "h1": 1,
+        "brokenId": [],
+        "overflow": [],
+        "menu": false,
+        "heroLines": 3,
+        "sameRow": true,
+        "transitions": false,
+        "axe": [],
+        "interactions": "complete"
+      },
+      "1024": {
+        "longestLine": 64,
+        "width": 1024,
+        "height": 4800,
+        "fonts": [
+          "Archivo:loaded",
+          "Source Sans 3:loaded"
+        ],
+        "h1": 1,
+        "brokenId": [],
+        "overflow": [],
+        "menu": false,
+        "heroLines": 3,
+        "sameRow": true,
+        "transitions": false,
+        "axe": [],
+        "interactions": "complete"
+      },
+      "1440": {
+        "longestLine": 66,
+        "width": 1440,
+        "height": 4945,
+        "fonts": [
+          "Archivo:loaded",
+          "Source Sans 3:loaded"
+        ],
+        "h1": 1,
+        "brokenId": [],
+        "overflow": [],
+        "menu": false,
+        "heroLines": 3,
+        "sameRow": true,
+        "transitions": false,
+        "axe": [],
+        "interactions": "complete"
+      }
+    },
+    "errors": []
+  },
+  "edge": {
+    "version": "159.0.4402.78",
+    "widths": {
+      "360": {
+        "longestLine": 46,
+        "width": 360,
+        "height": 6706,
+        "fonts": [
+          "Archivo:loaded",
+          "Source Sans 3:loaded"
+        ],
+        "h1": 1,
+        "brokenId": [],
+        "overflow": [],
+        "menu": true,
+        "heroLines": 3,
+        "sameRow": true,
+        "transitions": false,
+        "interactions": "complete"
+      },
+      "768": {
+        "longestLine": 52,
+        "width": 768,
+        "height": 5224,
+        "fonts": [
+          "Archivo:loaded",
+          "Source Sans 3:loaded"
+        ],
+        "h1": 1,
+        "brokenId": [],
+        "overflow": [],
+        "menu": false,
+        "heroLines": 3,
+        "sameRow": true,
+        "transitions": false,
+        "interactions": "complete"
+      },
+      "1024": {
+        "longestLine": 64,
+        "width": 1024,
+        "height": 4800,
+        "fonts": [
+          "Archivo:loaded",
+          "Source Sans 3:loaded"
+        ],
+        "h1": 1,
+        "brokenId": [],
+        "overflow": [],
+        "menu": false,
+        "heroLines": 3,
+        "sameRow": true,
+        "transitions": false,
+        "interactions": "complete"
+      },
+      "1440": {
+        "longestLine": 66,
+        "width": 1440,
+        "height": 4945,
+        "fonts": [
+          "Archivo:loaded",
+          "Source Sans 3:loaded"
+        ],
+        "h1": 1,
+        "brokenId": [],
+        "overflow": [],
+        "menu": false,
+        "heroLines": 3,
+        "sameRow": true,
+        "transitions": false,
+        "interactions": "complete"
+      }
+    },
+    "errors": []
+  },
+  "firefox": {
+    "version": "162.0.1",
+    "widths": {
+      "360": {
+        "longestLine": 46,
+        "width": 360,
+        "height": 6707,
+        "fonts": [
+          "Archivo:loaded",
+          "\"Source Sans 3\":loaded"
+        ],
+        "h1": 1,
+        "brokenId": [],
+        "overflow": [],
+        "menu": true,
+        "heroLines": 3,
+        "sameRow": true,
+        "transitions": false,
+        "interactions": "complete"
+      },
+      "768": {
+        "longestLine": 56,
+        "width": 768,
+        "height": 5224,
+        "fonts": [
+          "Archivo:loaded",
+          "\"Source Sans 3\":loaded"
+        ],
+        "h1": 1,
+        "brokenId": [],
+        "overflow": [],
+        "menu": false,
+        "heroLines": 3,
+        "sameRow": true,
+        "transitions": false,
+        "interactions": "complete"
+      },
+      "1024": {
+        "longestLine": 64,
+        "width": 1024,
+        "height": 4801,
+        "fonts": [
+          "Archivo:loaded",
+          "\"Source Sans 3\":loaded"
+        ],
+        "h1": 1,
+        "brokenId": [],
+        "overflow": [],
+        "menu": false,
+        "heroLines": 3,
+        "sameRow": true,
+        "transitions": false,
+        "interactions": "complete"
+      },
+      "1440": {
+        "longestLine": 65,
+        "width": 1440,
+        "height": 4945,
+        "fonts": [
+          "Archivo:loaded",
+          "\"Source Sans 3\":loaded"
+        ],
+        "h1": 1,
+        "brokenId": [],
+        "overflow": [],
+        "menu": false,
+        "heroLines": 3,
+        "sameRow": true,
+        "transitions": false,
+        "interactions": "complete"
+      }
+    },
+    "errors": []
+  },
+  "webkit": {
+    "version": "27.2",
+    "widths": {
+      "360": {
+        "longestLine": 46,
+        "width": 360,
+        "height": 6706,
+        "fonts": [
+          "Archivo:loaded",
+          "\"Source Sans 3\":loaded"
+        ],
+        "h1": 1,
+        "brokenId": [],
+        "overflow": [],
+        "menu": true,
+        "heroLines": 3,
+        "sameRow": true,
+        "transitions": false,
+        "interactions": "complete"
+      },
+      "768": {
+        "longestLine": 51,
+        "width": 768,
+        "height": 5224,
+        "fonts": [
+          "Archivo:loaded",
+          "\"Source Sans 3\":loaded"
+        ],
+        "h1": 1,
+        "brokenId": [],
+        "overflow": [],
+        "menu": false,
+        "heroLines": 3,
+        "sameRow": true,
+        "transitions": false,
+        "interactions": "complete"
+      },
+      "1024": {
+        "longestLine": 64,
+        "width": 1024,
+        "height": 4806,
+        "fonts": [
+          "Archivo:loaded",
+          "\"Source Sans 3\":loaded"
+        ],
+        "h1": 1,
+        "brokenId": [],
+        "overflow": [],
+        "menu": false,
+        "heroLines": 3,
+        "sameRow": true,
+        "transitions": false,
+        "interactions": "complete"
+      },
+      "1440": {
+        "longestLine": 64,
+        "width": 1440,
+        "height": 4945,
+        "fonts": [
+          "Archivo:loaded",
+          "\"Source Sans 3\":loaded"
+        ],
+        "h1": 1,
+        "brokenId": [],
+        "overflow": [],
+        "menu": false,
+        "heroLines": 3,
+        "sameRow": true,
+        "transitions": false,
+        "interactions": "complete"
+      }
+    },
+    "errors": []
+  }
+}

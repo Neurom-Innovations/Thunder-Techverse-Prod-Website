@@ -1,0 +1,96 @@
+{
+  "mobile": {
+    "lighthouse": "13.9.1",
+    "url": "http://127.0.0.1:4173/",
+    "scores": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "metrics": {
+      "first-contentful-paint": "0.8 s",
+      "largest-contentful-paint": "1.1 s",
+      "total-blocking-time": "0 ms",
+      "cumulative-layout-shift": "0",
+      "speed-index": "0.8 s",
+      "total-byte-weight": "Total size was 74 KiB"
+    },
+    "warnings": [],
+    "diagnostics": [
+      [
+        "unminified-css",
+        "Est savings of 3 KiB",
+        null
+      ],
+      [
+        "cache-insight",
+        "Est savings of 60 KiB",
+        null
+      ],
+      [
+        "document-latency-insight",
+        "Est savings of 9 KiB",
+        null
+      ],
+      [
+        "network-dependency-tree-insight",
+        null,
+        null
+      ],
+      [
+        "render-blocking-insight",
+        "Est savings of 150 ms",
+        null
+      ]
+    ]
+  },
+  "desktop": {
+    "lighthouse": "13.9.1",
+    "url": "http://127.0.0.1:4173/",
+    "scores": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "metrics": {
+      "first-contentful-paint": "0.2 s",
+      "largest-contentful-paint": "0.3 s",
+      "total-blocking-time": "0 ms",
+      "cumulative-layout-shift": "0",
+      "speed-index": "0.2 s",
+      "total-byte-weight": "Total size was 78 KiB"
+    },
+    "warnings": [],
+    "diagnostics": [
+      [
+        "unminified-css",
+        "Est savings of 3 KiB",
+        null
+      ],
+      [
+        "cache-insight",
+        "Est savings of 64 KiB",
+        null
+      ],
+      [
+        "document-latency-insight",
+        "Est savings of 9 KiB",
+        null
+      ],
+      [
+        "network-dependency-tree-insight",
+        null,
+        null
+      ],
+      [
+        "render-blocking-insight",
+        null,
+        null
+      ]
+    ]
+  }
+}

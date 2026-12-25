@@ -1,0 +1,232 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 820 660" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round">
+  <title>Plant survey in isometric projection</title>
+  <style>
+    svg { --ink:#3B2A20; --clay:#A8583A; --paper:#F5EDE0; --dune:#D9BE94; color:var(--ink) }
+    .paper { fill:var(--paper) } .sand { fill:var(--dune) }
+    .clay { color:var(--clay) } .solid { fill:currentColor }
+    .fine { stroke-width:.65 } .hair { stroke-width:.5 } .edge { stroke-width:1.35 }
+    .hidden { stroke-dasharray:4 4 } .axis { stroke-dasharray:14 4 2 4 }
+  </style>
+  <defs>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M0 44V0h44" stroke-width=".7"/>
+    </pattern>
+    <pattern id="site-grid" width="48" height="23.04" patternUnits="userSpaceOnUse">
+      <path d="m0 0 48 23.04M48 0 0 23.04" stroke-width=".45"/>
+    </pattern>
+    <pattern id="hatch" width="4" height="4" patternUnits="userSpaceOnUse">
+      <path d="m0 4 4-4" stroke-width=".55"/>
+    </pattern>
+    <pattern id="slats" width="3" height="6" patternUnits="userSpaceOnUse">
+      <path d="M1 0v6" stroke-width=".7"/>
+    </pattern>
+    <pattern id="dots" width="6" height="6" patternUnits="userSpaceOnUse">
+      <circle r=".65" cx="3" cy="3" stroke="none" fill="#A8583A"/>
+    </pattern>
+    <path id="cross" d="M-6 0H6M0-6V6"/>
+    <g id="target">
+      <circle r="6" class="paper"/><circle r="2" class="solid" stroke="none"/>
+      <path d="M-11 0h7m8 0h7M0-11v7m0 8v7"/>
+    </g>
+    <g id="survey">
+      <use xlink:href="#cross" x="132"/><use xlink:href="#cross" x="264"/>
+      <use xlink:href="#cross" x="396"/><use xlink:href="#cross" x="528"/>
+      <use xlink:href="#cross" x="660"/><use xlink:href="#cross" x="792"/>
+    </g>
+
+    <!-- Two families of elevation curves -->
+    <path id="ridge" d="M379-82C393 36 468 18 477 114S448 255 559 259 663 176 714 245 704 398 860 376"/>
+    <g id="ridge-set">
+      <use xlink:href="#ridge" stroke-width="1.25"/>
+      <use xlink:href="#ridge" transform="translate(6 -10)"/>
+      <use xlink:href="#ridge" transform="translate(12 -20)"/>
+      <use xlink:href="#ridge" transform="translate(18 -30)"/>
+      <use xlink:href="#ridge" transform="translate(24 -40)"/>
+    </g>
+    <path id="valley" d="M-75 441C5 405 14 484 83 484S161 441 209 477 201 570 287 576 388 529 443 576 491 705 561 710"/>
+    <g id="valley-set">
+      <use xlink:href="#valley" stroke-width="1.25"/>
+      <use xlink:href="#valley" transform="translate(-4 9) scale(.985 1)"/>
+      <use xlink:href="#valley" transform="translate(-8 18) scale(.97 1)"/>
+      <use xlink:href="#valley" transform="translate(-12 27) scale(.955 1)"/>
+      <use xlink:href="#valley" transform="translate(-16 36) scale(.94 1)"/>
+    </g>
+    <linearGradient id="fade-x">
+      <stop stop-color="white" stop-opacity="0"/><stop offset=".14" stop-color="white"/>
+      <stop offset=".92" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fade-y" x2="0" y2="1">
+      <stop stop-color="white" stop-opacity="0"/><stop offset=".16" stop-color="white"/>
+      <stop offset=".84" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="sides"><rect width="820" height="660" fill="url(#fade-x)" stroke="none"/></mask>
+    <mask id="ends"><rect width="820" height="660" fill="url(#fade-y)" stroke="none"/></mask>
+
+    <!-- Vessel shell, winding stair and perimeter handrail -->
+    <g id="tank">
+      <path class="paper edge" d="M-57-65V0a57 24 0 0 0 114 0v-65Z"/>
+      <path fill="url(#slats)" stroke="none" d="M12-40V23Q56 19 57 0v-65Z"/>
+      <path class="fine" d="M-57-49a57 24 0 0 0 114 0M-57-33a57 24 0 0 0 114 0M-57-17a57 24 0 0 0 114 0M-57-3a57 24 0 0 0 114 0M-52-54v62m11-56v63m18-56v63M0-41v65m22-66v64m19-69v62m11-69V9"/>
+      <ellipse cy="-65" rx="57" ry="24" class="paper edge"/>
+      <ellipse cy="-65" rx="51" ry="20" class="fine"/>
+      <path class="fine" d="m-51-65 51-4 51 4M0-45v-40m-37 6 37 10 37-10M-37-51 0-69l37 18"/>
+      <path class="paper" d="M-5-72v5a5 2 0 0 0 10 0v-5Z"/><ellipse cy="-72" rx="5" ry="2" class="paper"/>
+      <g class="fine">
+        <ellipse cy="-74" rx="57" ry="24"/>
+        <path d="M-57-74v9m4-17v9m11-17v9m19-14v9M0-98v9m23-7v9m19-3v9m11-1v9m4-1v9M-53-65v9m11-2v9m19-3v9m23-7v9m23-11v9m19-15v9m11-16v9"/>
+      </g>
+      <path class="paper" d="M-57-65Q-66-33-6 17v7Q-66-21-57-65Z"/>
+      <path d="M-57-74Q-66-42-6 8v9m-11-19v9m-10-19v10m-9-19v9m-8-19v10m-6-19v9m-5-19v9" class="fine"/>
+      <path d="M-48-24l-3 1m8 6-3 2m8 4-3 3m9 4-3 3m9 3-3 3m9 3-3 3m10 3-3 3"/>
+    </g>
+
+    <!-- Pipe bridge bay, projected onto either axis -->
+    <g id="bay">
+      <path class="paper" d="M0-50h38v13H0z"/>
+      <path d="m0-50 19 13 19-13M0-37l19-13 19 13M0-37V0h3v-37m0 1L36-1m0-35L3-1m33-36V0h2v-37" class="fine"/>
+      <path d="M0-52h38M0-57h38M0-60h38M3-60v8m32-8v8"/>
+    </g>
+    <g id="bridge">
+      <use xlink:href="#bay"/><use xlink:href="#bay" x="38"/><use xlink:href="#bay" x="76"/><use xlink:href="#bay" x="114"/>
+    </g>
+    <g id="stack">
+      <path class="paper edge" d="M-12 0l5-157H7L12 0Q0 9-12 0Z"/>
+      <path class="clay solid" d="M-7-150q7 4 14 0l.5 14q-7.5 4-15 0Zm-1 28q8 4 16 0l.5 14q-8.5 4-17 0Z"/>
+      <path fill="url(#slats)" stroke="none" d="m1-155 6-2 5 157-11 4Z"/>
+      <ellipse cy="-157" rx="7" ry="2.8" class="paper"/>
+      <ellipse cy="-157" rx="5" ry="1.6" class="solid"/>
+      <path d="M-9-97q9 6 18 0m-19 30q10 6 20 0m-21 28q11 6 22 0M-7-161-12-12M-3-160-7-10" class="fine"/>
+      <path stroke-width="4" stroke-dasharray=".3 4" stroke-linecap="butt" d="M-5-159-9-12"/>
+    </g>
+
+    <!-- Distillation column decks -->
+    <g id="deck">
+      <path class="paper" d="M-29 0a29 11 0 0 0 58 0v3a29 11 0 0 1-58 0Z"/>
+      <path d="M-29-10a29 11 0 0 0 58 0M-29-5a29 11 0 0 0 58 0M-29-10V0m3-5V5m5-7V8m9-8v10M0 1v10M12 0v10m9-12V8m5-13V5m3-15V0" class="fine"/>
+    </g>
+    <g id="column">
+      <path class="paper edge" d="M-23 0v-22l5-9v-168q0-10 14-13v-10h8v10q14 3 14 13v168l5 9V0Q0 14-23 0Z"/>
+      <path fill="url(#slats)" stroke="none" d="M2-211q16 4 16 12v168l5 9V0Q11 6 2 6Z"/>
+      <path class="fine" d="M-18-199q18 10 36 0m-36 23q18 10 36 0m-36 41q18 10 36 0m-36 42q18 10 36 0m-36 42q18 10 36 0m-41 30q23 13 46 0M-14-204v174M-8-200v170M-2-198v170"/>
+      <path d="M-16-190h-8v60h-12V-8m15-182v57h-12V-8M18-184h8v79h8V-6m-16-175h5v79h8v96"/>
+      <use xlink:href="#deck" y="-200"/><use xlink:href="#deck" y="-158"/>
+      <use xlink:href="#deck" y="-116"/><use xlink:href="#deck" y="-74"/>
+      <use xlink:href="#deck" y="-32"/>
+      <g class="clay"><path d="M-15-194V-12M-9-193v183"/>
+        <path stroke-width="6" stroke-dasharray=".55 4" stroke-linecap="butt" d="M-12-193V-11"/>
+      </g>
+      <path d="M-4-222h8M0-222v-21m-2 5h4M5-209v-7h9v9m-30 3v-13m-2 0h4M-6-15h10V7H-6z"/>
+    </g>
+
+    <!-- Wall panels and steel roof trusses -->
+    <g id="panel">
+      <path fill="url(#slats)" d="M0 0h32v76H0Z"/>
+      <path d="M2 0v76m28-76v76M0 6h32M0 67h32"/>
+      <path class="paper" d="M3 13h26v24H3Z"/>
+      <path class="fine" d="M3 21h26M3 29h26M9 13v24m7-24v24m7-24v24"/>
+      <path class="paper" d="M6 47h20v29H6z"/>
+      <path d="M6 50h20m-20 4h20m-20 4h20m-20 4h20m-20 4h20m-20 4h20" class="hair"/>
+    </g>
+    <g id="hall">
+      <path d="M0 0 80-38.4 208 23v76L128 138 0 76Z" class="paper edge"/>
+      <path d="m128 62 40-38 40-1v76l-80 39z" class="paper edge"/>
+      <g transform="matrix(1 .48 0 1 0 0)">
+        <use xlink:href="#panel"/><use xlink:href="#panel" x="32"/><use xlink:href="#panel" x="64"/><use xlink:href="#panel" x="96"/>
+      </g>
+      <g transform="matrix(1 -.48 0 1 128 62)">
+        <path d="M0 0h80M0 8h80M0 70h80M5 0v76M75 0v76M20 0v76M60 0v76M6 15h68v15H6zM8 22h65m-61-7v15m16-15v15m12-15v15m12-15v15m16-15v15" class="fine"/>
+        <path d="M23 76V36h34v40Z" fill="url(#hatch)"/>
+        <path d="M40 36v40M23 39h34"/>
+        <path d="M0 0h80L40-19Z" fill="url(#slats)"/>
+      </g>
+      <path class="paper edge" d="m-4 0 44-39 132 63-44 40zM40-39l40-1 132 63-40 1Z"/>
+      <path d="m4-1 127 61M11-7l127 61M18-13l127 61M25-19l127 61M32-25l127 61M39-31l127 61M20 11l43-39M49 26l43-40M81 41l43-40M111 55l43-40M56-38 188 24M70-38l126 60" class="fine"/>
+      <path class="clay" d="M-3 0l131 64M40-39l132 63M128 64l44-40 40-1" stroke-width="1.65"/>
+    </g>
+    <g id="box" class="paper">
+      <path d="m0 0 24-12 46 22v29L46 51 0 29Z"/>
+      <path d="m0 0 46 22 24-12M46 22v29M4 7l37 18v10L4 17Z"/>
+      <path d="M7 9v8m5-6v8m6-6v9m6-6v9m6-6v9m6-6v9m14-8 16-8v21l-16 8Z" class="fine"/>
+    </g>
+    <g id="unit">
+      <path d="M-14-46V0q14 11 28 0v-46Z" class="paper"/>
+      <ellipse cy="-46" rx="14" ry="6" class="paper"/>
+      <path d="M-14-31q14 11 28 0m-28 16q14 11 28 0M4-40V4m3-45V4m3-46V3m2-46V2M0-46v-13h17" class="fine"/>
+    </g>
+  </defs>
+
+  <g mask="url(#sides)"><g mask="url(#ends)">
+    <path d="M0 0h820v660H0z" stroke="none" fill="url(#grid)" opacity=".30"/>
+    <g class="clay fine" opacity=".61">
+      <use xlink:href="#ridge-set" transform="translate(0 25)"/>
+      <use xlink:href="#ridge-set" transform="translate(30 -25)"/>
+      <use xlink:href="#ridge-set" transform="translate(60 -75)"/>
+      <use xlink:href="#ridge-set" transform="translate(90 -125)"/>
+      <use xlink:href="#ridge-set" transform="translate(120 -175)"/>
+      <use xlink:href="#ridge-set" transform="translate(150 -225)"/>
+      <use xlink:href="#valley-set" transform="translate(20 -45) scale(1.08 1)"/>
+      <use xlink:href="#valley-set"/><use xlink:href="#valley-set" transform="translate(-20 45) scale(.925 1)"/>
+      <use xlink:href="#valley-set" transform="translate(-40 90) scale(.85 1)"/>
+    </g>
+    <g class="clay fine">
+      <use xlink:href="#survey" y="132"/><use xlink:href="#survey" y="264"/>
+      <use xlink:href="#survey" y="396"/><use xlink:href="#survey" y="528"/>
+      <path class="axis" d="M0 350 660 667M5 410 715 69M13 572 820 184M172 116l648 311M396 0v660M0 396h820M660 60v515M132 63v470"/>
+      <path d="m46 399 375 180 349-168M627 491l86-41M412 544v55M67 410v-67M742 362v70M396 47H153m243 278H153M176 42v292M169 54l14-14m-14 292 14-14M412 589l18-20M52 413l20-21m658 49 20-21"/>
+      <path class="hidden" d="M132 132h528v396H132zM528 65v533M88 220h656M48 484h720"/>
+      <use xlink:href="#target" x="132" y="132"/><use xlink:href="#target" x="660" y="132"/>
+      <use xlink:href="#target" x="660" y="528"/><use xlink:href="#target" x="132" y="528"/>
+    </g>
+    <path d="m43 382 341-166 386 181-350 165Z" fill="url(#dots)" stroke="none"/>
+  </g></g>
+
+  <!-- Surveyed plot and its access roads -->
+  <path class="paper" d="m65 380 319-153 358 172-319 153Z"/>
+  <path fill="url(#site-grid)" opacity=".45" d="m65 380 319-153 358 172-319 153Z"/>
+  <g class="fine">
+    <path d="m80 380 304-146 343 165-304 146ZM102 380l282-135 321 154-282 135ZM334 490l286-137M350 497l286-137M174 344l305 147M190 336l300 145"/>
+    <path d="m78 387 345 166 316-152v5L423 558 78 392Z" fill="url(#hatch)"/>
+    <path class="hidden" d="m91 380 293-141 332 160-293 141Z"/>
+  </g>
+
+  <!-- Furnace row and process train, back to front -->
+  <use xlink:href="#stack" transform="translate(284 303) scale(1.03 1.28)"/>
+  <use xlink:href="#stack" transform="translate(247 322) scale(.84 1.03)"/>
+  <use xlink:href="#hall" transform="translate(154 308) scale(.66)"/>
+  <use xlink:href="#bridge" transform="matrix(1 .48 0 1 421 272)"/>
+  <use xlink:href="#column" transform="translate(460 313) scale(.73 .78)"/>
+  <use xlink:href="#column" transform="translate(396 320) scale(1.02 1.09)"/>
+  <use xlink:href="#column" transform="translate(330 334) scale(.74 .71)"/>
+  <path d="M288 327v-54l11-5v-24l18-9M293 330v-55l10-5v-24l14-7M420 330v-64l17-8v-50l11-5M424 330v-62l17-8v-50l7-3" class="edge"/>
+  <g transform="matrix(1 -.48 0 1 278 383)"><use xlink:href="#bridge"/></g>
+  <use xlink:href="#hall" transform="translate(491 276) scale(.97)"/>
+  <use xlink:href="#box" x="572" y="365"/>
+  <use xlink:href="#unit" x="461" y="360"/><use xlink:href="#unit" x="495" y="377"/>
+  <use xlink:href="#unit" x="529" y="394"/><use xlink:href="#unit" x="563" y="411"/>
+  <use xlink:href="#bridge" transform="matrix(1 .48 0 1 367 363)"/>
+  <g class="clay" stroke-width="1.6">
+    <path d="m356 251 12 6v41l153 74 2 20 40 20M351 256l12 6v40l154 74v20l42 20"/>
+    <path d="M445 246v65l39 19v24M449 248v60l39 19v29"/>
+  </g>
+
+  <!-- Foreground manifold and storage compound -->
+  <use xlink:href="#tank" transform="translate(263 375) scale(.73)"/>
+  <use xlink:href="#tank" transform="translate(175 401) scale(.83)"/>
+  <use xlink:href="#bridge" transform="matrix(1 -.48 0 1 319 458)"/>
+  <use xlink:href="#bridge" transform="matrix(1 .48 0 1 264 416)"/>
+  <g class="clay edge">
+    <path d="M183 350v-13l28-14 205 99 80-39v-26M188 352v-12l23-11 205 99 85-41v-27"/>
+  </g>
+  <use xlink:href="#tank" transform="translate(275 454) scale(1.04)"/>
+  <use xlink:href="#box" x="370" y="462"/>
+  <use xlink:href="#box" x="446" y="428"/>
+  <use xlink:href="#tank" transform="translate(555 455) scale(.64 .84)"/>
+  <g class="fine">
+    <path d="m368 474-32-16v-9l12-6 17 8 60-29 23 11m-80 46-35-17v-12m159 4 48-24v-17m-43 44 47-24v-19M324 475l97 47 101-49M320 477l101 49 105-51"/>
+    <path d="M70 344v55M26 380h82m591 19h83m-40-33v65M423 502v95" class="clay axis"/>
+  </g>
+  <g class="clay">
+    <use xlink:href="#target" x="65" y="380"/><use xlink:href="#target" x="742" y="399"/>
+    <use xlink:href="#target" x="423" y="553"/>
+  </g>
+</svg>
