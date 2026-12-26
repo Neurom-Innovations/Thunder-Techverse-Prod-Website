@@ -282,7 +282,28 @@
     <div class="wrap">
       <div class="footer-brand">
         <a class="footer-logo" href="#top" tabindex="0" aria-label="Thunder Techverse home">
-          <img src="images/thunder-techverse-logo.webp" width="1007" height="420" alt="Thunder Techverse">
+          <svg viewBox="0 0 1007 420" width="168" height="70" aria-hidden="true">
+            <defs>
+              <!-- The logo inks have little blue compared with the white background. -->
+              <filter id="footer-ink" color-interpolation-filters="sRGB">
+                <feColorMatrix result="ink" values="1 0 0 0 0
+                                       0 1 0 0 0
+                                       0 0 1 0 0
+                                       0 0 -1.55 1.53 0"/>
+                <!-- Separate the navy lettering from the dark footer. -->
+                <feColorMatrix in="SourceGraphic" values="0 0 0 0 0.96
+                                                         0 0 0 0 0.93
+                                                         0 0 0 0 0.88
+                                                         -2 0 0 1.15 0"/>
+                <feMorphology operator="dilate" radius="5" result="edge"/>
+                <feMerge>
+                  <feMergeNode in="edge"/>
+                  <feMergeNode in="ink"/>
+                </feMerge>
+              </filter>
+            </defs>
+            <image href="images/thunder-techverse-logo.webp" width="1007" height="420" filter="url(#footer-ink)"/>
+          </svg>
         </a>
         <p>Thunder Techverse Private Limited, Visakhapatnam, Andhra Pradesh</p>
       </div>

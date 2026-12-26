@@ -295,13 +295,7 @@ footer nav { gap: 0 clamp(16px, 5vw, 32px); }
 footer p { max-width: 52ch; }
 .footer-brand { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
 .footer-logo { display: block; width: 168px; }
-.footer-logo img {
-  width: 100%;
-  height: auto;
-  /* Blend the white backdrop into the dark footer and keep the lettering light. */
-  filter: grayscale(1) invert(1) brightness(1.6);
-  mix-blend-mode: screen;
-}
+.footer-logo svg { display: block; width: 100%; height: auto; }
 
 @media (prefers-reduced-motion: no-preference) {
   nav a, .button {
