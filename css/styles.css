@@ -115,7 +115,7 @@ svg { flex: none; fill: none; stroke: currentColor; stroke-width: 1.6; }
   padding-block: 12px;
   text-decoration: none;
 }
-.wordmark img { flex: none; width: clamp(132px, 34vw, 168px); height: auto; }
+.wordmark img { flex: none; width: clamp(132px, 34vw, 168px); height: auto; mix-blend-mode: multiply; }
 .menu-button {
   flex: none;
   min-width: 44px;
@@ -295,7 +295,13 @@ footer nav { gap: 0 clamp(16px, 5vw, 32px); }
 footer p { max-width: 52ch; }
 .footer-brand { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
 .footer-logo { display: block; width: 168px; }
-.footer-logo img { width: 100%; height: auto; }
+.footer-logo img {
+  width: 100%;
+  height: auto;
+  /* Blend the white backdrop into the dark footer and keep the lettering light. */
+  filter: grayscale(1) invert(1) brightness(1.6);
+  mix-blend-mode: screen;
+}
 
 @media (prefers-reduced-motion: no-preference) {
   nav a, .button {
