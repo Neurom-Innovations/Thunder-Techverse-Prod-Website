@@ -38,8 +38,16 @@ Open [http://127.0.0.1:4173/](http://127.0.0.1:4173/) on this computer. If that 
 Select-String -Path index.html,robots.txt,sitemap.xml -Pattern '\[EMAIL\]|\[PHONE\]|127\.0\.0\.1|localhost'
 ```
 
-## Deployment after approval
+## CI/CD
 
-1. Use a static HTTPS host with `index.html` as the root document. Upload only `index.html`, `favicon.svg`, `robots.txt`, `sitemap.xml`, `css/`, `js/`, `fonts/` and `images/`. Preserve the directory layout and font licenses.
-2. Enable Brotli or gzip for text assets, serve SVG as `image/svg+xml` and WOFF2 as `font/woff2`. Configure caching for static assets and revalidation for HTML. Refresh cached files when releasing updates.
-3. Verify the live page, all menu and footer anchors, the contact links, Open Graph image, canonical URL, sitemap and robots file. Rerun mobile Lighthouse on the live host. No analytics or external font service is required.
+GitHub Actions checks pull requests to `main` for JavaScript syntax errors and broken local asset or page-anchor references. A push to `main` runs the same checks, packages only the site files, and deploys them to GitHub Pages.
+
+For the first workflow deployment, set **Settings → Pages → Build and deployment → Source** to **GitHub Actions**. The workflow preserves the custom domain by including `CNAME`; it does not publish the QA reports or screenshots.
+
+These automated checks do not enforce the launch checklist or company approval. Merging to `main` publishes the site, so complete the required approvals before merging launch changes.
+
+## Deployment details
+
+GitHub Pages serves `index.html` as the root document. The workflow publishes `CNAME`, `index.html`, `favicon.svg`, `robots.txt`, `sitemap.xml`, and the `css/`, `js/`, `fonts/` and `images/` directories, preserving their layout and font licenses.
+
+Before launch, complete the checks above and verify the live page, menu and footer anchors, contact links, Open Graph image, canonical URL, sitemap and robots file. Rerun mobile Lighthouse on the live host. No analytics or external font service is required.
